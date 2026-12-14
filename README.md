@@ -175,6 +175,6 @@ shotframe/
 
 ## 许可
 
-[MIT](LICENSE) © 2026 anlingyaxv
+[MIT](LICENSE) © 2026 Evenplum
 
 可以自由使用、修改、分发、商用，保留版权声明即可。想改成自己的品牌也随意。

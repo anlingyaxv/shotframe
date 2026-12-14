@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "ShotFrame 网页截图 · 画框标注",
+  "version": "1.4.1",
+  "description": "整页 / 画框 / 可见区域截图，支持方框、箭头、文字、序号、马赛克标注，纯本地导出 PNG / JPG，不走任何服务器，不会出现 404。",
+  "minimum_chrome_version": "102",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads",
+    "storage",
+    "clipboardWrite"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "ShotFrame 截图（Alt+Shift+X 整页）",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "commands": {
+    "capture-full": {
+      "suggested_key": {
+        "default": "Alt+Shift+X"
+      },
+      "description": "整页截屏"
+    }
+  }
+}
